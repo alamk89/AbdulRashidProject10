@@ -1,0 +1,28 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+{% if error %}
+
+    <h2>Error</h2>
+    <p>{{ error }}</p>
+
+{% else %}
+
+    <h2>Tax Calculation Result</h2>
+
+    <p>Your income: ${{ "%.2f"|format(income) }}</p>
+
+    <p>Your calculated tax: ${{ "%.2f"|format(tax) }}</p>
+
+{% endif %}
+
+<br>
+
+<a href="/">Calculate Again</a>
+
+{% endblock %}
+
+
+
