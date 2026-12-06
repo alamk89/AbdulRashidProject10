@@ -1,32 +1,16 @@
-Project 9 - Progressive Tax Calculator
+Project 10 Answers
 
-Task 4: Results of all the 4 tests I ran
+Task 2: Git Log
+Here is my Git history:
+PS C:\Users\Khano\Downloads\AbdulRashidProject9> git log --oneline
+95aabc9 (HEAD -> main) Add project answers and AI reflection
+c8c0352 (origin/main) Add project README
+0d0c5f6 Add Flask tax calculator project
+PS C:\Users\Khano\Downloads\AbdulRashidProject9> 
 
-Test 1: First bracket boundary
-Income entered: $27,500
-Expected tax: $1,375.00
-Actual tax: $1,375.0
-Result: Passed
+Task 3: GitHub Repository
+Here is the link to my GitHub project:
 
-Test 2: Second bracket boundary
-Income entered: $58,300
-Expected tax: $4,455.00
-Actual tax: $4,455.00
-Result: Passed
-
-Test 3: Zero income
-Income entered: $0
-Expected tax: $0.00
-Actual tax: $0.00
-Result: Passed
-
-Test 4: Negative income
-Income entered: -$1000
-Expected result: Error message
-Actual result: Income cannot be negative.
-Result: Passed
-
+https://github.com/alamk89/AbdulRashidProject10
 
 Task 5: AI Reflection
-
-I wanted to let AI choose three different brackets with each having different cutoffs and rates, rather than copying the textbook example.I tested the calculator myself and checked the test cases that were required. I figured out how different tax brackets and the way the bracket calculates only part of the income. The calculator also check for negative income before calculating so it works fine.
